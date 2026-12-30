@@ -10,7 +10,7 @@
   <a href="https://raspberryx.net" target="_blank" rel="noreferrer"><img src="https://shields.io" alt="Website" /></a>
   <a href="https://discord.com/invite/DSuF6XgXMG" target="_blank" rel="noreferrer"><img src="https://shields.io" alt="Discord" /></a>
   <a href="https://x.com" target="_blank" rel="noreferrer"><img src="https://shields.io" alt="X" /></a>
-  <a href="https://www.tiktok.com/@raspberryxstudios" target="_blank" rel="noreferrer"><img src="https://shields.io" alt="TikTok" /></a>
+  <a href="https://www.tiktok.com/@raspberryxstudios" target="_blank" rel="noreferrer"><img src="[https://shields.io](https://img.shields.io/badge/YOUTUBE-@christitustech-dc2626?style=for-the-badge&logo=youtube&logoColor=white&labelColor=1c1917)" alt="TikTok" /></a>
 </p>
 
 ---
