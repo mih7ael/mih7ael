@@ -59,9 +59,7 @@ All your games in one library. One click starts your game and the apps you use w
   <img alt="PowerShell" src="https://img.shields.io/badge/PowerShell-1A1416?style=for-the-badge">
 </p>
 
-## Open source, made with Claude
-
-<p>
+<p align="center">
   <a href="https://github.com/mih7ael/raspberry-x-os/blob/main/LICENSE"><img alt="Open source: GPL-3.0" src="https://img.shields.io/badge/Open_source-GPL--3.0-DA1340?style=for-the-badge&logo=opensourceinitiative&logoColor=white"></a>
   <a href="https://claude.com"><img alt="Made with Claude" src="https://img.shields.io/badge/Made_with-Claude-D97757?style=for-the-badge&logo=claude&logoColor=white"></a>
 </p>
