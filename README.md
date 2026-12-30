@@ -17,7 +17,7 @@ I got tired of Windows showing me ads and running things I never asked for, so I
 
 Both are free and open source. No tracking, no paywall, and you can look up every change I make to your PC.
 
-I design, build and test everything myself. If something breaks or you have an idea, tell me on [Discord](https://discord.gg/DSuF6XgXMG).
+I decide what goes in, design it and test it on my own PC. If something breaks or you have an idea, tell me on [Discord](https://discord.gg/DSuF6XgXMG).
 
 ## My projects
 
@@ -58,3 +58,12 @@ All your games in one library. One click starts your game and the apps you use w
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-1A1416?style=for-the-badge&logo=javascript&logoColor=white">
   <img alt="PowerShell" src="https://img.shields.io/badge/PowerShell-1A1416?style=for-the-badge">
 </p>
+
+## Open source, made with Claude
+
+<p>
+  <a href="https://github.com/mih7ael/raspberry-x-os/blob/main/LICENSE"><img alt="Open source: GPL-3.0" src="https://img.shields.io/badge/Open_source-GPL--3.0-DA1340?style=for-the-badge&logo=opensourceinitiative&logoColor=white"></a>
+  <a href="https://claude.com"><img alt="Made with Claude" src="https://img.shields.io/badge/Made_with-Claude-D97757?style=for-the-badge&logo=claude&logoColor=white"></a>
+</p>
+
+All my code is public, so you can check what it does before you install it. I make Raspberry X together with [Claude](https://claude.com), the AI from Anthropic. It wrote a big part of the app and the tweaks.
