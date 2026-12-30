@@ -48,7 +48,7 @@ All your games in one library. One click starts your game and the apps you use w
 </tr>
 </table>
 
-## What I use
+## How it's made
 
 <p align="center">
   <img alt="Rust" src="https://img.shields.io/badge/Rust-1A1416?style=for-the-badge&logo=rust&logoColor=white">
