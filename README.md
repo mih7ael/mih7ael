@@ -1,39 +1,80 @@
-<div align="center">
+<p align="center">
+  <img src="./banner.png" alt="Raspberry X: The next chapter of gaming software" width="100%" />
+</p>
 
-![Raspberry X: The next chapter of gaming software](./banner.png)
+<p align="center">
+  Windows 11 Gaming Optimization · Lightweight Game Launcher · Open Source Software
+</p>
 
-**Lightweight, open-source gaming software & Windows 11 optimizations.**
-
-[![Website](https://shields.io)](https://raspberryx.net)
-[![Discord](https://shields.io)](https://discord.com/invite/DSuF6XgXMG)
-[![X](https://shields.io)](https://x.com)
-[![TikTok](https://shields.io)](https://www.tiktok.com/@raspberryxstudios)
-
-</div>
-
----
-
-### About Me
-
-Hey, I'm **Mih7ael** (`he/him`) — creator of **Raspberry X Studios**. I build fast, zero-telemetry desktop apps and system tweaks for PC gamers using **Rust**, **Tauri**, **TypeScript**, **React**, and **PowerShell**.
+<p align="center">
+  <a href="https://raspberryx.net" target="_blank" rel="noreferrer"><img src="https://shields.io" alt="Website" /></a>
+  <a href="https://discord.com/invite/DSuF6XgXMG" target="_blank" rel="noreferrer"><img src="https://shields.io" alt="Discord" /></a>
+  <a href="https://x.com" target="_blank" rel="noreferrer"><img src="https://shields.io" alt="X" /></a>
+  <a href="https://www.tiktok.com/@raspberryxstudios" target="_blank" rel="noreferrer"><img src="https://shields.io" alt="TikTok" /></a>
+</p>
 
 ---
 
-### Projects
+## About Me
 
-| Project | What It Does | Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **[Raspberry X Launcher](https://github.com)** | Lightweight Windows game launcher. Combines Steam, Epic, GOG, EA, Ubisoft, Battle.net, Riot & more into one library with one-click app profiles and zero telemetry. | `Rust` `Tauri` `React` `TypeScript` | [GitHub](https://github.com) • [Website](https://raspberryx.net) |
-| **[Raspberry X OS](https://github.com)** | Clean, optimized Windows 11 for gaming. Builds a custom ISO or tweaks an existing install with 220+ reversible settings and reduced background services. | `PowerShell` `Rust` `Tauri` `React` | [GitHub](https://github.com) • [Website](https://raspberryx.net) |
-| **[Raspberry X Website](https://github.com)** | Official website and documentation hub for Raspberry X software. | `JavaScript` | [GitHub](https://github.com) • [Live Site](https://raspberryx.net) |
+Hey, I'm **Mih7ael** (`he/him`) — creator of **Raspberry X Studios**. I build lightweight, privacy-focused desktop tools and Windows 11 optimizations for PC gamers using **Rust**, **Tauri**, **TypeScript**, **React**, and **PowerShell**.
 
 ---
 
-### Tech Stack
+## Featured Projects
 
-![Rust](https://shields.io)
-![Tauri](https://shields.io)
-![TypeScript](https://shields.io)
-![React](https://shields.io)
-![JavaScript](https://shields.io)
-![PowerShell](https://shields.io)
+<table>
+<tr>
+<td valign="top" width="50%">
+
+<p align="center">
+  <a href="https://github.com">
+    <img src="https://githubusercontent.com" alt="Raspberry X Launcher" />
+  </a>
+</p>
+
+### [Raspberry X Launcher](https://github.com)
+Lightweight game launcher for Windows. Combines Steam, Epic, GOG, EA, Ubisoft, Battle.net, Riot & more into one library—launching your games and apps in one click with zero telemetry.
+* **Stack:** `Rust` · `Tauri` · `React` · `TypeScript`
+* **Links:** [GitHub Repo](https://github.com) · [Website](https://raspberryx.net)
+
+</td>
+<td valign="top" width="50%">
+
+<p align="center">
+  <a href="https://github.com">
+    <img src="https://githubusercontent.com" alt="Raspberry X OS" />
+  </a>
+</p>
+
+### [Raspberry X OS](https://github.com)
+Clean, debloated Windows 11 for gaming. Builds a custom ISO or tweaks an existing install with 220+ transparent, reversible settings and reduced background services.
+* **Stack:** `PowerShell` · `Rust` · `Tauri` · `React`
+* **Links:** [GitHub Repo](https://github.com) · [Website](https://raspberryx.net)
+
+</td>
+</tr>
+</table>
+
+---
+
+## Tech Stack
+
+<p align="center">
+  <img src="https://shields.io" alt="Rust" />
+  <img src="https://shields.io" alt="Tauri" />
+  <img src="https://shields.io" alt="TypeScript" />
+  <img src="https://shields.io" alt="React" />
+  <img src="https://shields.io" alt="JavaScript" />
+  <img src="https://shields.io" alt="PowerShell" />
+</p>
+
+---
+
+<p align="center">
+  <a href="https://raspberryx.net">Website</a> ·
+  <a href="https://discord.com/invite/DSuF6XgXMG">Discord</a> ·
+  <a href="https://x.com">X</a> ·
+  <a href="https://www.tiktok.com/@raspberryxstudios">TikTok</a> ·
+  <a href="https://github.com">Website Repo</a>
+</p>
