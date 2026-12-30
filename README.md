@@ -66,4 +66,4 @@ All your games in one library. One click starts your game and the apps you use w
   <a href="https://claude.com"><img alt="Made with Claude" src="https://img.shields.io/badge/Made_with-Claude-D97757?style=for-the-badge&logo=claude&logoColor=white"></a>
 </p>
 
-All my code is public, so you can check what it does before you install it. I make Raspberry X together with [Claude](https://claude.com), the AI from Anthropic. It wrote a big part of the app and the tweaks.
+All my code is public, so you can check what it does before you install it. I make Raspberry X together with [Claude](https://claude.com), the AI from Anthropic.
